@@ -1,0 +1,7 @@
+{
+  "slides": [
+    {"kicker": "tip 01", "title": "Give the model a role", "body": "One line of context changes the whole answer."},
+    {"kicker": "tip 02", "title": "Ask for a format", "code": "Return a table: tool | price | best for"},
+    {"kicker": "recap", "title": "Role + task + format", "body": "Try it on your next prompt."}
+  ]
+}

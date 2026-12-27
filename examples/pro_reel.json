@@ -1,0 +1,23 @@
+{
+  "out_dir": "out/pro_reel_demo",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "hook": [["THIS", "PAGE"], ["IS", "FREE"]],
+  "hook_accent": ["FREE"],
+  "script": [
+    "{@open}Most people never scroll this far.",
+    "~But the best part is {@faq}right here.",
+    "{@price}It costs [$0|zero]."
+  ],
+  "pages": {
+    "home": {"url": "https://example.com/", "phrases": ["Example Domain", "More information"]}
+  },
+  "shots": [
+    {"at": "@open", "type": "page", "page": "home", "focus": "Example Domain", "zoom": [1.2, 1.35],
+     "hl": [{"p": "Example Domain", "style": "mark"}]},
+    {"at": "@faq", "type": "page", "page": "home", "focus": "More information",
+     "cursor": {"to": "More information", "click": true}},
+    {"at": "@price", "type": "bigtype", "kicker": "PRICE", "old": "$20", "new": "$0", "serif": "really."}
+  ],
+  "cover": {"t": 1.0, "shift": 240, "kicker": "SAVE THIS"}
+}

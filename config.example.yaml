@@ -1,0 +1,41 @@
+# Copy to config.yaml (gitignored) and fill the env vars in your shell or a local .env.
+# Never paste secrets or account identifiers here: reference them as ${ENV_VAR}.
+
+brand:
+  watermark: "${WATERMARK}"          # e.g. "@yourhandle"
+  fonts_dir: "${FONTS_DIR}"          # folder with Poppins / Instrument Serif / JetBrains Mono / Anton (OFL)
+
+tts:
+  backend: chatterbox                # chatterbox (MIT, local) | edge (drafts)
+  chatterbox:
+    exaggeration: 0.5                # 0.5-0.7 = more animated delivery
+    cfg_weight: 0.4
+  edge:
+    voice: en-US-AndrewMultilingualNeural
+    rate: "+10%"
+
+render:
+  width: 1080
+  height: 1920
+  fps: 30
+  loudness_lufs: -14
+
+quality_gate:
+  min_s: 15
+  max_s: 90
+  lufs_target: -14.0
+  lufs_tol: 0.6
+  min_word_match: 0.95               # whisper transcript vs script
+  min_review_score: 9                # every agent reviewer role, 0-10
+
+media:
+  pixabay_api_key: "${PIXABAY_API_KEY}"
+  freesound_api_key: "${FREESOUND_API_KEY}"
+  user_agent: "${MEDIA_USER_AGENT}"
+
+drive:
+  state_file: .state/drive_state.json
+  folders:                           # Google Drive folder IDs for the upload queue
+    drafts: "${DRIVE_FOLDER_DRAFTS}"
+    scheduled: "${DRIVE_FOLDER_SCHEDULED}"
+    posted: "${DRIVE_FOLDER_POSTED}"

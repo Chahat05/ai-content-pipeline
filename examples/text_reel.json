@@ -1,0 +1,9 @@
+{
+  "beats": [
+    {"type": "big", "text": "Stop writing prompts like this", "dur": 2.0},
+    {"type": "strike", "kicker": "what most people type", "text": "Write me a blog post about coffee", "dur": 2.4},
+    {"type": "type", "kicker": "paste this instead", "text": "You are a barista with 10 years of experience. Write 3 hooks about cold brew for beginners.", "dur": 4.0},
+    {"type": "result", "text": "Specific role + task + format = usable output", "dur": 2.4},
+    {"type": "cta", "text": "Save this", "sub": "for your next prompt", "dur": 1.8}
+  ]
+}

@@ -1,0 +1,50 @@
+# secrets & local config
+.env
+config.yaml
+*.key
+*credentials*.json
+token*.json
+client_secret*.json
+
+# runtime state, logs, outputs
+.state/
+*.log
+*_state.json
+drive_folders.json
+out/
+runs/
+build/
+src/pilots/**/vo/
+src/pilots/**/qa/
+src/pilots/**/img/
+src/pilots/**/fonts/
+**/timeline.json
+**/pending.json
+**/credits.json
+
+# media (renders and assets stay out of git)
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ttf
+*.otf
+!docs/img/*.png
+!docs/img/*.jpg
+
+# private material
+private/
+voice_private/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

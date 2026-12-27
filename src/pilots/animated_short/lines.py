@@ -1,0 +1,31 @@
+# The Man Who Sold the Moon for $5 — script lines (id, speaker, text, gap_after_s)
+VOICES = {
+    "NARR":  ("en-US-AndrewMultilingualNeural", "+10%", "+0Hz"),
+    "GARY":  ("en-US-BrianNeural", "+6%", "-2Hz"),
+    "BUYER": ("en-US-EmmaNeural", "+8%", "+4Hz"),
+    "ALIEN": ("en-US-GuyNeural", "+18%", "+45Hz"),
+    "MOON":  ("en-US-AvaNeural", "-4%", "-6Hz"),
+}
+LINES = [
+    ("n01", "NARR", "This man sold the Moon for five dollars.", 0.25),
+    ("n02", "NARR", "Gary was bored. So at 2 a.m., he snapped a photo out his window and posted it online.", 0.15),
+    ("g01", "GARY", "Moon. Slightly used. Five dollars. Pickup only.", 0.25),
+    ("n03", "NARR", "He went to sleep. He woke up to ten million views.", 0.1),
+    ("n04", "NARR", "And one message.", 0.1),
+    ("b01", "BUYER", "Is this still available?", 0.1),
+    ("g02", "GARY", "Yes. Pickup only.", 0.25),
+    ("n05", "NARR", "Then the bidding war started. The space agency offered one billion dollars.", 0.1),
+    ("n06", "NARR", "A billionaire offered two billion and a yacht.", 0.1),
+    ("n07", "NARR", "Someone's grandma offered fifty bucks and a lasagna.", 0.2),
+    ("n08", "NARR", "So Gary did what any smart seller would do. He raised the price to six dollars.", 0.3),
+    ("n09", "NARR", "But the Moon saw the listing. And the Moon was offended.", 0.2),
+    ("n10", "NARR", "The tides quit. The oceans just sat there, sulking. Gravity got weird. Cats floated. Cars floated. A man's wig reached orbit.", 0.2),
+    ("n11", "NARR", "Then aliens left a review. One star.", 0.1),
+    ("a01", "ALIEN", "Moon has holes. Very disappointing.", 0.15),
+    ("g03", "GARY", "Those are craters. Pickup only.", 0.3),
+    ("n12", "NARR", "At midnight, the auction closed. The winning bid? Five dollars, exact change. From the Moon itself.", 0.2),
+    ("n13", "NARR", "It bought itself. The tides came back. The cats came down. And Gary got a five-star review.", 0.1),
+    ("m01", "MOON", "Great seller. Would buy myself again.", 0.3),
+    ("n14", "NARR", "Gary looked at his five dollars. Then he looked at the ocean.", 0.15),
+    ("n15", "NARR", "Next week, he lists the ocean.", 0.0),
+]

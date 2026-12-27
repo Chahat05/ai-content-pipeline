@@ -1,0 +1,15 @@
+# core
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+soundfile>=0.12
+scipy>=1.11
+opencv-python-headless>=4.9
+# speech
+chatterbox-tts>=0.1          # TTS, MIT licence (pulls torch / torchaudio)
+edge-tts>=6.1                # optional draft voice with native word boundaries
+faster-whisper>=1.0          # word timings + transcript QA
+# capture / sourcing
+playwright>=1.44             # then: playwright install chromium
+yt-dlp>=2024.5
+# system tools (not pip): ffmpeg + ffprobe, curl, gws (Google Workspace CLI) for the Drive queue
